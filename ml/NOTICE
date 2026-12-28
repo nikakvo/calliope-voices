@@ -1,0 +1,36 @@
+Malayalam Tiny Voca
+
+Source code: Apache License 2.0 (see LICENSE), except where noted below.
+
+- src/tiny_voca is based on tiny-voca by n4ze3m (https://github.com/n4ze3m/tiny-voca) and its Dutch version
+  tiny-voca-nl by tetsuo (https://github.com/tetsuo/tiny-voca-nl, commit 6356640), both Apache-2.0.
+  Changed here: malayalam.py is new; text.py, infer.py, data.py and train.py were modified for Malayalam,
+  packed training data and training without a preloaded cache.
+- training/prepare_ml.py adapts its word anchoring and duration code from multilingual-browser-tts by DarvinX
+  (https://github.com/DarvinX/multilingual-browser-tts, commit f297772), Apache-2.0.
+- src/tiny_voca/assets_ml/lexicon.json was made by running eSpeak NG over a word list from
+  Hansda/malayalam-voice-compact (https://huggingface.co/Hansda/malayalam-voice-compact), Apache-2.0.
+- agent/bodhan.py is a Python port of the Bodhan runtime in Muesli (https://github.com/Muesli-HQ/muesli):
+
+  MIT License. Copyright (c) 2026 Pranav Hari
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+  documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+  permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+  Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+  WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+  COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+  OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Voice model and samples/*.wav: CC BY-SA 4.0. They were trained on, or made by a model trained on,
+Hansda/malayalam-maya2-jahnavi-20h by Tamal Hansda (https://huggingface.co/datasets/Hansda/malayalam-maya2-jahnavi-20h),
+CC BY-SA 4.0, synthetic speech from the Jahnavi voice of Maya 2 Native by Maya Research. See the dataset page for the
+sources of its text.
+
+Not included, downloaded or installed separately under their own terms: eSpeak NG (GPL-3.0-or-later), Bodhan
+Indic-Transcribe Flex (Bodhan AI Open Model License), Gemma 4 (Google), Silero VAD (MIT).

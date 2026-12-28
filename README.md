@@ -1,0 +1,18 @@
+# Calliope voices
+
+Text-to-speech models for [Calliope](https://github.com/nikakvo/Calliope), an offline speech engine for Android. Their makers publish them only as PyTorch checkpoints; here they are as ONNX files, which run on a phone. The app downloads them from its voice catalog.
+
+The voices were made and trained by the people named below, not by this project. Every folder has the license, the credits and the list of changes.
+
+| Language | Voices | License | Original |
+|---|---|---|---|
+| [Greek](el/) | 2 | CC-BY-4.0 | [ComputationalLinguisticsPlatform/tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr) |
+| [Hindi](hi/) | 8 | CC-BY-4.0 | [RL10x/tiny-voca-hindi](https://huggingface.co/RL10x/tiny-voca-hindi) |
+| [Malayalam](ml/) | 6 | CC-BY-SA-4.0 | [Aslamsdm/malayalam-tiny-voca](https://huggingface.co/Aslamsdm/malayalam-tiny-voca) |
+| [Polish](pl/) | 1 | OpenMDW-1.1 | [cpral/MikolAI-Tyci-Tyci-4.53M-0.3-Polish-PL-TTS](https://huggingface.co/cpral/MikolAI-Tyci-Tyci-4.53M-0.3-Polish-PL-TTS) |
+| [Urdu](ur/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-urdu](https://huggingface.co/oddadmix/tiny-voca-urdu) |
+| [Uzbek](uz/) | 1 | Apache-2.0 | [Inomjonov/tiny-voca-uzbek-navoiy](https://huggingface.co/Inomjonov/tiny-voca-uzbek-navoiy) |
+
+## Format
+
+Inputs: `tokens` and `stress` (int64, 1 x N), `voice` (int64), `speed`, `pitch_shift`, `pitch_range` (float32). Outputs: `audio` (24 kHz) and `durations` (frames of 256 samples per token). `model.json` lists the symbols in the order of their ids. A model needs the text rules it was trained with; those are part of Calliope.

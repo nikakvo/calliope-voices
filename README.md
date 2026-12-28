@@ -11,6 +11,7 @@ The voices were made and trained by the people named below, not by this project.
 | [Hindi](hi/) | 8 | CC-BY-4.0 | [RL10x/tiny-voca-hindi](https://huggingface.co/RL10x/tiny-voca-hindi) |
 | [Malayalam](ml/) | 6 | CC-BY-SA-4.0 | [Aslamsdm/malayalam-tiny-voca](https://huggingface.co/Aslamsdm/malayalam-tiny-voca) |
 | [Polish](pl/) | 1 | OpenMDW-1.1 | [cpral/MikolAI-Tyci-Tyci-4.53M-0.3-Polish-PL-TTS](https://huggingface.co/cpral/MikolAI-Tyci-Tyci-4.53M-0.3-Polish-PL-TTS) |
+| [Telugu](te/) | 6 | Apache-2.0 | [JaiJaya/telugu-tiny-voca](https://huggingface.co/JaiJaya/telugu-tiny-voca) |
 | [Urdu](ur/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-urdu](https://huggingface.co/oddadmix/tiny-voca-urdu) |
 | [Uzbek](uz/) | 1 | Apache-2.0 | [Inomjonov/tiny-voca-uzbek-navoiy](https://huggingface.co/Inomjonov/tiny-voca-uzbek-navoiy) |
 

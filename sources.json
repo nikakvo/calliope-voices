@@ -20,5 +20,7 @@
  {"language": "ml_IN", "repo": "github:AslamSDM/malayalam-tiny-voca", "commit": "af9396099a4db32c7a3b16c5cc9bb194b52ba7d0"},
  {"language": "pl_PL", "repo": "github:adamo1139/mikolai-tts-tyci", "commit": "feda932d26ec6bd7f752ac71a7be14a95917e395"},
  {"language": "fa_IR", "repo": "oddadmix/tiny-voca-persian", "commit": "1de559f77a885fc5534a07c415dcb109e08f31db"},
- {"language": "fa_IR", "repo": "mehdi-hf/persian-g2p-tiny", "commit": "3f6994c82e52628fe948102a7009d281fc9aa99d"}
+ {"language": "fa_IR", "repo": "mehdi-hf/persian-g2p-tiny", "commit": "3f6994c82e52628fe948102a7009d281fc9aa99d"},
+ {"language": "te_IN", "repo": "JaiJaya/telugu-tiny-voca", "commit": "6f450f4fef7a36be33a9d8e253f9a5656cc12bed"},
+ {"language": "te_IN", "repo": "github:Jaya325/telugu-tiny-voca", "commit": "d4585afd2c2accecc4e2ef0de110b36854a204f3"}
 ]

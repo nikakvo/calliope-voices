@@ -1,0 +1,22 @@
+[
+ {"language": "en_US", "repo": "n4ze3m/tiny-voca", "commit": "5fe06641d0afecb3c04bc9faca2cf64d9b2b1600"},
+ {"language": "en_US", "repo": "oddadmix/tiny-voca-english", "commit": "fdc1245c29917d7fc71192ebf7103370ca2a3195"},
+ {"language": "en_US", "repo": "mlntcandy/tiny-voca-hd", "commit": "0b7e79e10095a7130b4fe7eff89f0df309604fce"},
+ {"language": "en_US", "repo": "uezo/maid-k2-3481-tiny-voca", "commit": "87afe045b02750fa9777017bde74c116b662bf03"},
+ {"language": "es_ES", "repo": "marcosmaceo/tiny-voca-es", "commit": "9898eaef9b245d7a5240156eed919ee1bd2a9b84"},
+ {"language": "fr_FR", "repo": "DanielSuncost/tiny-voca-fr", "commit": "d64bedcddfbe06f6d7f74f127fef29499a58e0c0"},
+ {"language": "nl_NL", "repo": "xxy998/tiny-voca-nl", "commit": "ba761f35b72b76d473af2f1daea079944601c69f"},
+ {"language": "pt_BR", "repo": "Haple/tiny-voca-ptbr-kokoro", "commit": "596401fc87f1635f73326872001e370d3aedab9b"},
+ {"language": "ru_RU", "repo": "egnch/tiny-voca-ru", "commit": "406538817cc365e55b6571c12b81ca74e4cb878c"},
+ {"language": "si_LK", "repo": "eminduperera/tiny-voca-sinhala", "commit": "c54a456ed65ac8173a666a69b81d99c4ac882dd6"},
+ {"language": "zh_CN", "repo": "github:ValueMoonLab/qora-voca-zh", "commit": "bfa6f88b0d6bc694d2a4c638a8578e941f8fe52b"},
+ {"language": "tr_TR", "repo": "oddadmix/tiny-voca-turkish", "commit": "857b4d0948d654a0f9d486d87d8c1c0a98ca8775"},
+ {"language": "el_GR", "repo": "ComputationalLinguisticsPlatform/tiny-voca-gr", "commit": "016aa011f9a66280d2320f07c860a90ad57d0332"},
+ {"language": "hi_IN", "repo": "RL10x/tiny-voca-hindi", "commit": "e8acd1f7bd063c898f7c4bd9f6f939f256a22597"},
+ {"language": "ml_IN", "repo": "Aslamsdm/malayalam-tiny-voca", "commit": "605904562cec6ed0b3df74af549a46e4f2fe6e6c"},
+ {"language": "pl_PL", "repo": "cpral/MikolAI-Tyci-Tyci-4.53M-0.3-Polish-PL-TTS", "commit": "e78541133fb3e147aa32ece8265f8c3965d32abe"},
+ {"language": "ur_PK", "repo": "oddadmix/tiny-voca-urdu", "commit": "fc5e38fbcd857e3f0fcb9f459bc24729f3d19711"},
+ {"language": "uz_UZ", "repo": "Inomjonov/tiny-voca-uzbek-navoiy", "commit": "3d960bd05c728b21fff4ec5154cada7f6b082df1"},
+ {"language": "ml_IN", "repo": "github:AslamSDM/malayalam-tiny-voca", "commit": "af9396099a4db32c7a3b16c5cc9bb194b52ba7d0"},
+ {"language": "pl_PL", "repo": "github:adamo1139/mikolai-tts-tyci", "commit": "feda932d26ec6bd7f752ac71a7be14a95917e395"}
+]

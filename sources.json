@@ -42,5 +42,6 @@
  {"language": "fi_FI", "repo": "github:Zokker1/tiny-voca-fi-v4", "commit": "2bbd33cb978bf9345ba3bed3ab51ee579323735b"},
  {"language": "he_IL", "repo": "thewh1teagle/piper-he-noa", "commit": "23f8e06909e9a1e562a50f99df63e3785451379a"},
  {"language": "he_IL", "repo": "renikud/renikud", "commit": "a59c632c8cbac0f8c63f298cad77ef3a3a2547c9"},
- {"language": "vi_VN", "repo": "datmt24/pocket-voices", "commit": "b42bb3d1bd2a88185d1d06e3476966f345a56619"}
+ {"language": "vi_VN", "repo": "datmt24/pocket-voices", "commit": "b42bb3d1bd2a88185d1d06e3476966f345a56619"},
+ {"language": "en_US", "repo": "KittenML/kitten-tts-2-nano", "commit": "0843ae614780b04e4260c91b601e374c4b81250d"}
 ]

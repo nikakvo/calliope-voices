@@ -8,6 +8,7 @@ The voices were made and trained by the people named below, not by this project.
 |---|---|---|---|
 | [Arabic](ar/) | 8 | Apache-2.0 | [oddadmix/tiny-voca-arabic-v2.1](https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1) |
 | [Danish](da/) | 1 | Apache-2.0 | [gowombat/tiny-voca-da](https://huggingface.co/gowombat/tiny-voca-da) |
+| [German](de/) | 12 | CC-BY-4.0 | [SebastianBodza/Kartoffel-TinyVoca-Nano](https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Nano) |
 | [Greek](el/) | 2 | CC-BY-4.0 | [ComputationalLinguisticsPlatform/tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr) |
 | [Persian](fa/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-persian](https://huggingface.co/oddadmix/tiny-voca-persian) |
 | [Hindi](hi/) | 8 | CC-BY-4.0 | [RL10x/tiny-voca-hindi](https://huggingface.co/RL10x/tiny-voca-hindi) |

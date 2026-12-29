@@ -20,6 +20,7 @@ The voices were made and trained by the people named below, not by this project.
 | [Telugu](te/) | 6 | Apache-2.0 | [JaiJaya/telugu-tiny-voca](https://huggingface.co/JaiJaya/telugu-tiny-voca) |
 | [Urdu](ur/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-urdu](https://huggingface.co/oddadmix/tiny-voca-urdu) |
 | [Uzbek](uz/) | 1 | Apache-2.0 | [Inomjonov/tiny-voca-uzbek-navoiy](https://huggingface.co/Inomjonov/tiny-voca-uzbek-navoiy) |
+| [Bengali, Gujarati, Kannada, Manipuri, Marathi, Odia, Punjabi, Sanskrit, Sindhi, Tamil](indic/) | 8 each | CC-BY-4.0 | [RL10x/tiny-voca-indic-30m](https://huggingface.co/RL10x/tiny-voca-indic-30m) |
 
 ## Format
 

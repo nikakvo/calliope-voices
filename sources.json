@@ -22,5 +22,8 @@
  {"language": "fa_IR", "repo": "oddadmix/tiny-voca-persian", "commit": "1de559f77a885fc5534a07c415dcb109e08f31db"},
  {"language": "fa_IR", "repo": "mehdi-hf/persian-g2p-tiny", "commit": "3f6994c82e52628fe948102a7009d281fc9aa99d"},
  {"language": "te_IN", "repo": "JaiJaya/telugu-tiny-voca", "commit": "6f450f4fef7a36be33a9d8e253f9a5656cc12bed"},
- {"language": "te_IN", "repo": "github:Jaya325/telugu-tiny-voca", "commit": "d4585afd2c2accecc4e2ef0de110b36854a204f3"}
+ {"language": "te_IN", "repo": "github:Jaya325/telugu-tiny-voca", "commit": "d4585afd2c2accecc4e2ef0de110b36854a204f3"},
+ {"language": "pt_PT", "repo": "joserui/tiny-voca-pt-pt", "commit": "faba20309ed835125782d9fd72f70de0c0da9a63"},
+ {"language": "pt_PT", "repo": "github:joseruimemory/tiny-voca-pt-pt", "commit": "5595cba4ff79a5c3587bc225bb9356b48d509e30"},
+ {"language": "da_DK", "repo": "gowombat/tiny-voca-da", "commit": "25da95097d92c6aa6e9b133ff67d99b86c53804c"}
 ]

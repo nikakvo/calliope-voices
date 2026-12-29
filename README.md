@@ -1,11 +1,12 @@
 # Calliope voices
 
-Text-to-speech models for [Calliope](https://github.com/nikakvo/Calliope), an offline speech engine for Android. Their makers publish them only as PyTorch checkpoints; here they are as ONNX files, which run on a phone. The app downloads them from its voice catalog.
+Text-to-speech models for [Calliope](https://github.com/nikakvo/Calliope), an offline speech engine for Android. Their makers publish them, or a part of them, only as PyTorch checkpoints; here they are as ONNX files, which run on a phone. The app downloads them from its voice catalog.
 
 The voices were made and trained by the people named below, not by this project. Every folder has the license, the credits and the list of changes.
 
 | Language | Voices | License | Original |
 |---|---|---|---|
+| [Danish](da/) | 1 | Apache-2.0 | [gowombat/tiny-voca-da](https://huggingface.co/gowombat/tiny-voca-da) |
 | [Greek](el/) | 2 | CC-BY-4.0 | [ComputationalLinguisticsPlatform/tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr) |
 | [Persian](fa/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-persian](https://huggingface.co/oddadmix/tiny-voca-persian) |
 | [Hindi](hi/) | 8 | CC-BY-4.0 | [RL10x/tiny-voca-hindi](https://huggingface.co/RL10x/tiny-voca-hindi) |

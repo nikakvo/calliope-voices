@@ -11,6 +11,7 @@ The voices were made and trained by the people named below, not by this project.
 | [German](de/) | 12 | CC-BY-4.0 | [SebastianBodza/Kartoffel-TinyVoca-Nano](https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Nano) |
 | [Greek](el/) | 2 | CC-BY-4.0 | [ComputationalLinguisticsPlatform/tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr) |
 | [Persian](fa/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-persian](https://huggingface.co/oddadmix/tiny-voca-persian) |
+| [Finnish](fi/) | 2 | Apache-2.0 | [Zokker1/tiny-voca-fi-v4](https://github.com/Zokker1/tiny-voca-fi-v4) |
 | [Hindi](hi/) | 8 | CC-BY-4.0 | [RL10x/tiny-voca-hindi](https://huggingface.co/RL10x/tiny-voca-hindi) |
 | [Indonesian](id/) | 4 | Apache-2.0 | [kudaliar/tiny-voca-id](https://huggingface.co/kudaliar/tiny-voca-id) |
 | [Italian](it/) | 14 | Apache-2.0 | [carbogninalberto/tiny-voca-it](https://github.com/carbogninalberto/tiny-voca-it) |

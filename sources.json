@@ -38,5 +38,6 @@
  {"language": "bn_IN gu_IN kn_IN mni_IN mr_IN or_IN pa_IN sa_IN sd_IN ta_IN", "repo": "RL10x/tiny-voca-indic-30m", "commit": "87dac47b8a2c3a3f51cdea0c3fbbd5e7a737a311"},
  {"language": "mg_MG", "repo": "darioooooo0o/malagasy-tts-mgvoca", "commit": "9474e447c0a9b63b44fea19e833f2999038738bf"},
  {"language": "ko_KR", "repo": "datmt24/pocket-voices", "commit": "b42bb3d1bd2a88185d1d06e3476966f345a56619"},
- {"language": "ja_JP", "repo": "datmt24/pocket-voices", "commit": "b42bb3d1bd2a88185d1d06e3476966f345a56619"}
+ {"language": "ja_JP", "repo": "datmt24/pocket-voices", "commit": "b42bb3d1bd2a88185d1d06e3476966f345a56619"},
+ {"language": "vi_VN", "repo": "datmt24/pocket-voices", "commit": "b42bb3d1bd2a88185d1d06e3476966f345a56619"}
 ]

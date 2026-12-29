@@ -29,6 +29,7 @@
  {"language": "ar_SA", "repo": "oddadmix/tiny-voca-arabic-v2.1", "commit": "4f367b2eaa60e9c6670cbd808b931d793bbcc983"},
  {"language": "ar_SA", "repo": "github:abjadai/catt", "commit": "fa4ecd09be963a8b9620d5d41c219146cd8f7b52"},
  {"language": "id_ID", "repo": "kudaliar/tiny-voca-id", "commit": "337fd3010c18eec705265ad768805a0e9db6f19f"},
+ {"language": "be_BY", "repo": "archivartaunik/SmallBE_TTS", "commit": "79ef96a5919f73a6c1d09a74e556c3291735167c"},
  {"language": "kk_KZ", "repo": "Smit-TV/tiny-voca-kazakh", "commit": "2b196c8a1ec81c716fe612666145e374795bdb28"},
  {"language": "lg_UG", "repo": "henryhale/tiny-voca-lg", "commit": "e9af16e91b2839fed080035fba85af0e058ea9c8"},
  {"language": "sw_KE", "repo": "adoamesh/tiny-voca-swahili", "commit": "e1b97760bc6897b2dd6aae4cacd350197bc0ee85"}

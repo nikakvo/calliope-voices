@@ -6,6 +6,7 @@ The voices were made and trained by the people named below, not by this project.
 
 | Language | Voices | License | Original |
 |---|---|---|---|
+| [Arabic](ar/) | 8 | Apache-2.0 | [oddadmix/tiny-voca-arabic-v2.1](https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1) |
 | [Danish](da/) | 1 | Apache-2.0 | [gowombat/tiny-voca-da](https://huggingface.co/gowombat/tiny-voca-da) |
 | [Greek](el/) | 2 | CC-BY-4.0 | [ComputationalLinguisticsPlatform/tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr) |
 | [Persian](fa/) | 2 | Apache-2.0 | [oddadmix/tiny-voca-persian](https://huggingface.co/oddadmix/tiny-voca-persian) |

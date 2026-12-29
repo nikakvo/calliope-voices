@@ -26,6 +26,8 @@
  {"language": "pt_PT", "repo": "joserui/tiny-voca-pt-pt", "commit": "faba20309ed835125782d9fd72f70de0c0da9a63"},
  {"language": "pt_PT", "repo": "github:joseruimemory/tiny-voca-pt-pt", "commit": "5595cba4ff79a5c3587bc225bb9356b48d509e30"},
  {"language": "da_DK", "repo": "gowombat/tiny-voca-da", "commit": "25da95097d92c6aa6e9b133ff67d99b86c53804c"},
+ {"language": "ar_SA", "repo": "oddadmix/tiny-voca-arabic-v2.1", "commit": "4f367b2eaa60e9c6670cbd808b931d793bbcc983"},
+ {"language": "ar_SA", "repo": "github:abjadai/catt", "commit": "fa4ecd09be963a8b9620d5d41c219146cd8f7b52"},
  {"language": "id_ID", "repo": "kudaliar/tiny-voca-id", "commit": "337fd3010c18eec705265ad768805a0e9db6f19f"},
  {"language": "lg_UG", "repo": "henryhale/tiny-voca-lg", "commit": "e9af16e91b2839fed080035fba85af0e058ea9c8"},
  {"language": "sw_KE", "repo": "adoamesh/tiny-voca-swahili", "commit": "e1b97760bc6897b2dd6aae4cacd350197bc0ee85"}

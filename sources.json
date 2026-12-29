@@ -32,5 +32,6 @@
  {"language": "be_BY", "repo": "archivartaunik/SmallBE_TTS", "commit": "79ef96a5919f73a6c1d09a74e556c3291735167c"},
  {"language": "kk_KZ", "repo": "Smit-TV/tiny-voca-kazakh", "commit": "2b196c8a1ec81c716fe612666145e374795bdb28"},
  {"language": "lg_UG", "repo": "henryhale/tiny-voca-lg", "commit": "e9af16e91b2839fed080035fba85af0e058ea9c8"},
- {"language": "sw_KE", "repo": "adoamesh/tiny-voca-swahili", "commit": "e1b97760bc6897b2dd6aae4cacd350197bc0ee85"}
+ {"language": "sw_KE", "repo": "adoamesh/tiny-voca-swahili", "commit": "e1b97760bc6897b2dd6aae4cacd350197bc0ee85"},
+ {"language": "it_IT", "repo": "github:carbogninalberto/tiny-voca-it", "commit": "3af29adc2b9dc0a0441fb1d8bb3507e1a7e0fc05"}
 ]
